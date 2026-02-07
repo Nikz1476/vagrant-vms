@@ -1,0 +1,7 @@
+
+# Vagrant runtime files
+**/.vagrant/
+
+# Optional
+*.log
+*.box
